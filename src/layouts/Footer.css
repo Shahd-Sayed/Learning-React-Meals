@@ -1,0 +1,13 @@
+/* Start Footer Style */
+
+footer {
+  text-align: center;
+  padding: 30px 0px;
+}
+footer p {
+  font-size: 1.3rem;
+  color: var(--dark-color);
+  font-weight: bold;
+}
+
+/* End Footer Style */

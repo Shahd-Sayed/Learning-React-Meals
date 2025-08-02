@@ -1,0 +1,44 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -ms-box-sizing: border-box;
+  -o-box-sizing: border-box;
+  text-transform: capitalize;
+}
+:root {
+  --dark-color: #222831;
+  --semi-dark-color: #393e34;
+  --semi-light-color: #948979;
+  --light-color: #dfd0b8;
+}
+body {
+  background-color: var(--light-color);
+}
+
+/* Start Selection Style */
+::selection {
+  background-color: var(--dark-color);
+  color: #fff;
+}
+/* End Selection Style */
+
+/* Start Scrollbar style */
+::-webkit-scrollbar {
+  width: 12px;
+  background-color: var(--light-color);
+  box-shadow: 0 4px 2px var(--dark-color) inset;
+}
+::-webkit-scrollbar-thumb {
+  background-color: var(--dark-color);
+  border-radius: 20px;
+  -webkit-border-radius: 20px;
+  -moz-border-radius: 20px;
+  -ms-border-radius: 20px;
+  -o-border-radius: 20px;
+}
+::-webkit-scrollbar-button {
+  background-color: var(--dark-color);
+}

@@ -1,0 +1,75 @@
+/* Start Cards Details Style */
+
+main .container .card_details {
+  color: var(--dark-color);
+}
+main .container .card_details img {
+  width: 100%;
+  border-radius: 60px;
+  -webkit-border-radius: 60px;
+  -moz-border-radius: 60px;
+  -ms-border-radius: 60px;
+  -o-border-radius: 60px;
+}
+main .container .card_details .close {
+  text-align: right;
+}
+main .container .card_details .close i {
+  font-size: 1.5rem;
+  color: var(--dark-color);
+  cursor: pointer;
+}
+main .container .card_details h1 {
+  text-align: center;
+  margin: 1rem 0rem;
+  color: var(--dark-color);
+}
+main .container .card_details .categoryArea {
+  display: flex;
+  justify-content: center;
+  gap: 50px;
+  margin: 1rem 0;
+}
+main .container .card_details .instructions,
+main .container .card_details .ingredinets {
+  margin: 1rem 0;
+  background-color: rgba(51, 51, 51, 0.0862745098);
+  padding: 20px;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+}
+main .container .card_details .instructions h5,
+main .container .card_details .ingredinets h5 {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+}
+main .container .card_details .instructions ul li,
+main .container .card_details .ingredinets ul li {
+  list-style: none;
+  padding: 6px;
+  color: var(--dark-color);
+}
+main .container .card_details .instructions p,
+main .container .card_details .ingredinets p {
+  color: var(--dark-color);
+}
+main .container .card_details .links {
+  display: flex;
+  justify-content: center;
+}
+main .container .card_details .links a {
+  background-color: var(--dark-color);
+  color: var(--light-color);
+  padding: 8px 15px;
+  text-decoration: none;
+  outline: none;
+  border-radius: 8px;
+  -webkit-border-radius: 8px;
+  -moz-border-radius: 8px;
+  -ms-border-radius: 8px;
+  -o-border-radius: 8px;
+}
+/* End Cards Details Style */
